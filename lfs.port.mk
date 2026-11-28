@@ -11,7 +11,7 @@ download:
 ifeq ($(SRCCD),archive)
 	@echo "Mode: Archive"
 	@if [ ! -f ${ARCHIVE} ]; then \
-		echo "File not found. Downloading ${ARCHIVE_FILE}..."; \
+		echo "File not found. Downloading ${ARCHIVE}..."; \
 		wget -c ${LINK}; \
 	else \
 		echo "Archive ${ARCHIVE} already exists. Skipping."; \
