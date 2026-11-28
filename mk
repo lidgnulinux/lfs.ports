@@ -19,7 +19,7 @@ search:
 	@echo ""
 	@find /var/lib/mk/ \
 		-name "*${q}*.mk" \
-		-exec make -f {} --eval='print-var: ; @echo -e "\033[1m$$(PKGNAME) / $$(VERSION)\033[0m \n  $$(COMMENT) \n"' print-var -s \; && echo ""
+		-exec make -f {} --eval='print-var: ; @echo -e "\e[1;32m$$(PKGNAME)\e[1;30m \e[1;37m/ $$(VERSION)\e[1;30m \n  \e[0;37m$$(COMMENT)\e[0;30m \e[0m \n"' print-var -s \;
 
 view:
 	@find /var/lib/mk/ \

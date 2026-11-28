@@ -1,5 +1,6 @@
 search:
-	@find -mindepth 2 -name "*${PKG}*" -type d -exec make -s -C {} --eval='print-var: ; @echo -e "\033[1m$$(PKGNAME) / $$(VERSION)\033[0m \n  $$(COMMENT) \n"' print-var -s \; && echo ""
+	@echo ""
+	@find -mindepth 2 -name "*${PKG}*" -type d -exec make -s -C {} --eval='print-var: ; @echo -e "\e[1;32m$$(PKGNAME)\e[1;30m \e[1;37m/ $$(VERSION)\e[1;30m \n  \e[0;37m$$(COMMENT)\e[0;30m \e[0m \n"' print-var -s \;
 
 build:
 	@make -C ${DIR} download extract build
