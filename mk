@@ -9,7 +9,7 @@ list:
 		-name "*.mk" \
 		-printf '%f\n' \
 		| cut -d "-" -f 1,2 \
-		| awk -F "-" '{print $$1,$$2}' | sort
+		| awk -F "-" '{print "\033[32m" $$1 "\033[30m","\033[37m" "/ " $$2 "\033[30m" "\033[0m"}' | sort
 
 content:
 	@echo ""
