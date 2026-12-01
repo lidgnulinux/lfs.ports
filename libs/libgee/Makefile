@@ -9,10 +9,11 @@ LINK = https://download.gnome.org/sources/libgee/0.20/libgee-0.20.8.tar.xz
 SRCCD = archive
 BUILD = make
 BUILDDIR = libgee-0.20.8
-AUTO_CONF = (cd ${BUILDDIR} && CFLAGS="-fpermissive" ./configure \
+AUTO_CONF = (cd ${BUILDDIR} && ./configure \
 	--prefix=/usr \
 	--sysconfdir=/etc \
 	--libdir=/usr/lib \
+	--enable-vala \
 	--disable-static)
 MAKEOPT =
 
