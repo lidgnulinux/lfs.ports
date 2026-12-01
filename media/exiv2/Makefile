@@ -1,14 +1,14 @@
 COMMENT = Exif and Iptc metadata manipulation library and tools.
-VERSION = 0.28.7
+VERSION = 0.28.9
 REVISION = 0
 CATEGORIES = media
 PKGNAME = exiv2
 HOMEPAGE = https://exiv2.org/
-ARCHIVE = exiv2-v0.28.7.tar.gz
-LINK = https://github.com/Exiv2/exiv2/archive/refs/tags/v0.28.7/exiv2-v0.28.7.tar.gz
+ARCHIVE = exiv2-v${VERSION}.tar.gz
+LINK = https://github.com/Exiv2/exiv2/archive/refs/tags/v${VERSION}/exiv2-v${VERSION}.tar.gz
 SRCCD = archive
 BUILD = cmake
-BUILDDIR = exiv2-0.28.7
+BUILDDIR = exiv2-${VERSION}
 BUILD_OPTION = -DCMAKE_BUILD_TYPE=None \
 	-DEXIV2_BUILD_SAMPLES=OFF \
 	-DEXIV2_ENABLE_BMFF=ON \
