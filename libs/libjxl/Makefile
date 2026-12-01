@@ -1,6 +1,6 @@
 COMMENT = JPEG XL image format reference implementation
-VERSION = 0.12.0
-REVISION = 1
+VERSION = 0.13.0
+REVISION = 0
 CATEGORIES = libs
 PKGNAME = libjxl
 HOMEPAGE = https://jpeg.org/jpegxl/
