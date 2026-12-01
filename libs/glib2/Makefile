@@ -1,26 +1,25 @@
 COMMENT = Low-level core library that forms the basis for projects such as GTK and GNOME
-VERSION = 2.89.4
+VERSION = 2.90.2
 GI_VERSION = 1.86.0
 REVISION = 0
 CATEGORIES = libs
 PKGNAME = glib2
 HOMEPAGE = https://wiki.gnome.org/Projects/GLib
-GLIB_ARCHIVE = glib-2.89.4.tar.xz
+GLIB_ARCHIVE = glib-2.90.2.tar.xz
 GOBJECT_ARCHIVE = gobject-introspection-1.86.0.tar.xz
-GLIB_LINK = https://download.gnome.org/sources/glib/2.89/glib-2.89.4.tar.xz
+GLIB_LINK = https://download.gnome.org/sources/glib/2.90/glib-2.90.2.tar.xz
 GOBJECT_LINK = https://download.gnome.org/sources/gobject-introspection/1.86/gobject-introspection-1.86.0.tar.xz
 SRCCD = archive
 BUILD = custom
-BUILDDIR = glib-2.89.4
-CFLAGS = -ffat-lto-objects -O2
+BUILDDIR = glib-2.90.2
 CXXFLAGS = -O2
 CPPFLAGS = -O2
 _PREFIX = $(CURDIR)/boostrap-glib
-export CFLAGS CXXFLAGS _PREFIX
+export CXXFLAGS _PREFIX
 
 prepare:
-	wget -c ${GOBJECT_LINK} 
-	wget -c ${GLIB_LINK} 
+	wget -c ${GOBJECT_LINK}
+	wget -c ${GLIB_LINK}
 
 glib-no-introspection:
 	tar -xf ${GLIB_ARCHIVE} 
