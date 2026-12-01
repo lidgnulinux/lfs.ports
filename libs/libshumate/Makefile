@@ -1,17 +1,15 @@
-COMMENT = GTK4 widget to display maps
-VERSION = 1.6.2
+COMMENT = GTK-4 widget to display maps.
+VERSION = 1.7.1
 REVISION = 0
 CATEGORIES = libs
 PKGNAME = libshumate
-HOMEPAGE = https://gitlab.gnome.org/GNOME/libshumate
-ARCHIVE = libshumate-1.6.2.tar.gz
-LINK = https://gitlab.gnome.org/GNOME/libshumate/-/archive/1.6.2/libshumate-1.6.2.tar.gz
+HOMEPAGE = 
+ARCHIVE = libshumate-${VERSION}.tar.xz
+LINK = https://download.gnome.org/sources/libshumate/1.7/${ARCHIVE}
 SRCCD = archive
 BUILD = meson
-BUILDDIR = libshumate-1.6.2
-BUILD_OPTION = -Dgtk_doc=false \
-	-Dvector_renderer=true \
-	-Dsysprof=disabled
+BUILDDIR = libshumate-${VERSION}
+BUILD_OPTION = --buildtype=release --wrap-mode=nofallback -Dgtk_doc=false 
 
 prepare:
 
