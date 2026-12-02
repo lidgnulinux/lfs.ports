@@ -1,5 +1,5 @@
 COMMENT = Protocol definitions and daemon for D-Bus at-spi
-VERSION = 2.62.1
+VERSION = 2.62.2
 REVISION = 0
 CATEGORIES = libs
 PKGNAME = at_spi2_core
