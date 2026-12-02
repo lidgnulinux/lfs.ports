@@ -14,7 +14,7 @@ BUILD_OPTION = -Dtests=false -Dmalcontent=false -Dsnap=false -Dlocation-services
 prepare:
 
 post_build:
-	install -Dm644 logo.png -t build/package/usr/share/lfs/logo.png
+	install -Dm644 logo.png -t build/package/usr/share/lfs
 
 post-install:
 	glib-compile-schemas /usr/share/glib-2.0/schemas/
