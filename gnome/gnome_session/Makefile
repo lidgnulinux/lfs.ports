@@ -1,0 +1,1 @@
+../../desktop/gnome_session/Makefile

@@ -1,0 +1,1 @@
+../../daemon/gnome_settings_daemon/Makefile

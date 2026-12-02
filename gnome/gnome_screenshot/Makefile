@@ -1,0 +1,1 @@
+../../tool/gnome_screenshot/Makefile

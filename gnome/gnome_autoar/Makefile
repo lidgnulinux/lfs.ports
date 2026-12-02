@@ -1,0 +1,1 @@
+../../libs/gnome_autoar/Makefile
