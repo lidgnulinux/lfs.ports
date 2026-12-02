@@ -1,6 +1,6 @@
 COMMENT = Sandboxed and extendable image decoding
-VERSION = 2.2.5
-REVISION = 1
+VERSION = 2.2.6
+REVISION = 0
 CATEGORIES = tool
 PKGNAME = libglycin
 HOMEPAGE = https://gitlab.gnome.org/GNOME/glycin
@@ -11,13 +11,11 @@ BUILD = meson
 BUILDDIR = glycin-${VERSION}
 BUILD_OPTION = -Dglycin-loaders=false \
 	-Dglycin-thumbnailer=false \
-	-Dlibglycin-gtk4=false \
+	-Dlibglycin-gtk4=true \
 	-Dtest_skip_install=true \
 	-Dtests=false
 
 prepare:
-	patch -p1 -d ${BUILDDIR} -i $(CURDIR)/patch/rustix.patch
-	patch -p1 -d ${BUILDDIR} -i $(CURDIR)/patch/bwrap-blocked.patch
 
 post_build:
 
