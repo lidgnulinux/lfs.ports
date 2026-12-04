@@ -1,15 +1,15 @@
-COMMENT = libraries used for displaying certificates and accessing key stores.
-VERSION = 4.4.1
+COMMENT = library that is designed to make it easier to access web services that claim to be "RESTful". 
+VERSION = 0.10.2
 REVISION = 0
 CATEGORIES = libs
-PKGNAME = gcr4
-HOMEPAGE = 
-ARCHIVE = gcr-4.4.1.tar.xz
-LINK =  https://download.gnome.org/sources/gcr/4.4/${ARCHIVE}
+PKGNAME = librest
+HOMEPAGE = https://www.gnome.org/
+ARCHIVE = librest-${VERSION}.tar.xz
+LINK =  https://download.gnome.org/sources/librest/0.10/${ARCHIVE}
 SRCCD = archive
 BUILD = meson
-BUILDDIR = gcr-4.4.1
-BUILD_OPTION = --buildtype=release -Dgtk_doc=false
+BUILDDIR = librest-${VERSION}
+BUILD_OPTION = --buildtype=release -Dgtk_doc=false -Dexamples=false
 
 prepare:
 
