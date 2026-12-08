@@ -1,15 +1,15 @@
-COMMENT = Provides functionality for the shader pipeline that allows Qt Quick to operate on Vulkan, Metal, and Direct3D, in addition to OpenGL
+COMMENT = Experimental module providing APIs and a host tool to host tool to perform graphics and compute shader conditioning
 VERSION = 6.12.0
-_V = 6.12
 REVISION = 0
 CATEGORIES = libs
 PKGNAME = qt6_shadertools
+HOMEPAGE = https://qt.io/
 ARCHIVE = qtshadertools-everywhere-src-${VERSION}.tar.xz
-LINK = https://download.qt.io/official_releases/qt/${_V}/${VERSION}/submodules/${ARCHIVE}
+LINK = https://download.qt.io/official_releases/qt/6.12/${VERSION}/submodules/${ARCHIVE}
 SRCCD = archive
 BUILD = cmake
 BUILDDIR = qtshadertools-everywhere-src-${VERSION}
-BUILD_OPTION = -DCMAKE_MESSAGE_LOG_LEVEL=STATUS
+BUILD_OPTION = -G Ninja -DCMAKE_BUILD_TYPE=Release
 
 prepare:
 
