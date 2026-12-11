@@ -1,14 +1,14 @@
 COMMENT = A fast, versatile, remote (and local) file-copying tool.
-VERSION = 3.4.1
+VERSION = 3.5.2
 REVISION = 0
 CATEGORIES = tool
 PKGNAME = rsync
 HOMEPAGE = https://rsync.samba.org
-ARCHIVE = rsync-3.4.1.tar.gz
-LINK = https://download.samba.org/pub/rsync/src/rsync-3.4.1.tar.gz
+ARCHIVE = rsync-3.5.2.tar.gz
+LINK = https://download.samba.org/pub/rsync/src/${ARCHIVE}
 SRCCD = archive
 BUILD = make
-BUILDDIR = rsync-3.4.1
+BUILDDIR = rsync-${VERSION}
 AUTO_CONF = (cd ${BUILDDIR} && ./configure \
 	--prefix=/usr \
 	--sysconfdir=/etc \
@@ -23,7 +23,6 @@ AUTO_CONF = (cd ${BUILDDIR} && ./configure \
 MAKEOPT =
 
 prepare:
-	for i in patch/*; do patch -p1 -d ${BUILDDIR} -i $(CURDIR)/$$i; done
 
 post_build:
 

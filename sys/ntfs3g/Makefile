@@ -1,5 +1,5 @@
 COMMENT = Drivers and utilities for the NTFS file system.
-VERSION = 2026.9.28
+VERSION = 2026.11.30
 REVISION = 0
 CATEGORIES = sys
 PKGNAME = ntfs3g
