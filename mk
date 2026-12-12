@@ -15,6 +15,7 @@ content:
 	@echo ""
 	@cat /var/log/mk/${PKG}-*list
 
+PKG=1
 search:
 	@echo ""
 	@find /var/lib/mk/ \
