@@ -41,8 +41,19 @@ help:
    \033[1mupgrade, u PKG=package\033[0m	upgrade package. \n\
    \033[1minfo-archive, ia A=archive\033[0m	view archive info. \n"
 
+_pkg=$(shell basename -s .tar.gz ${PKG} | cut -d "-" -f 1)
+INSTALLED=$(shell find /var/lib/mk/ -name "${_pkg}-*" -type f)
+
 install:
 	@echo "Installing package archive ${PKG}"
+	@echo "before that, let's check if the package is already installed or not."
+
+ifeq ($(INSTALLED),)
+	@echo "Oh, the package isn't installed, proceed to install."
+else
+	$(error it's already installed.)
+endif
+	@echo ""
 
 	@echo "extracting package archive ${PKG}"
 	@${TAR} -C / -xf ${PKG} --keep-directory-symlink
