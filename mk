@@ -4,7 +4,7 @@ package=$(patsubst %.tar.gz,%,$(notdir ${PKG}))
 TAR=/usr/bin/tar
 LIST=$(wildcard /var/log/mk/$(word 1, $(subst -, ,$(notdir ${PKG})))-*.list)
 _pkg=$(word 1, $(subst -, ,$(notdir ${PKG})))
-INSTALLED=$(shell find /var/lib/mk/ -name "${_pkg}-*" -type f)
+INSTALLED=$(wildcard /var/lib/mk/${_pkg}-*.mk)
 
 list:
 	@find /var/lib/mk/ \
