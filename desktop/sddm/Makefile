@@ -25,7 +25,7 @@ prepare:
 post_build:
 	@echo "replacing pam config with blfs config."
 	rm package/etc/pam.d/*
-	cp -r pam.d/* package/etc/pam.d/
+	cp -r pam/* package/etc/pam.d/
 
 post-install:
 
