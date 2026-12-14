@@ -104,6 +104,12 @@ info-archive:
 	@echo ""
 	@tar -xf ${A} ./var/lib/mk/ -O | make -f - info-package -s
 
+backup:
+	@echo "Creating backup archive for the $(word 1, $(subst -, ,$(notdir ${list}))) package."
+	@install -Dm644 ${list} -t pkg/var/log/mk/
+	@rsync -av --files-from=${list} / pkg/
+	@tar -C pkg -cvf "$(patsubst %.list,%,$(notdir ${list}))".tar.gz --owner=0 --group=0 .
+
 # target alias
 l: list
 c: content
