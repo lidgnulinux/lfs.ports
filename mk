@@ -1,8 +1,10 @@
 #!/usr/bin/make -f
 
-package=$(shell basename -s .tar.gz ${PKG})
+package=$(patsubst %.tar.gz,%,$(notdir ${PKG}))
 TAR=/usr/bin/tar
-LIST=$(wildcard /var/log/mk/$(shell basename -s .tar.gz ${PKG} | cut -d "-" -f 1)-*.list)
+LIST=$(wildcard /var/log/mk/$(word 1, $(subst -, ,$(notdir ${PKG})))-*.list)
+_pkg=$(word 1, $(subst -, ,$(notdir ${PKG})))
+INSTALLED=$(shell find /var/lib/mk/ -name "${_pkg}-*" -type f)
 
 list:
 	@find /var/lib/mk/ \
@@ -15,7 +17,6 @@ content:
 	@echo ""
 	@cat /var/log/mk/${PKG}-*list
 
-PKG=1
 search:
 	@echo ""
 	@find /var/lib/mk/ \
@@ -41,9 +42,6 @@ help:
    \033[1mremove, r PKG=<package path>\033[0m	remove package. \n\
    \033[1mupgrade, u PKG=package\033[0m	upgrade package. \n\
    \033[1minfo-archive, ia A=archive\033[0m	view archive info. \n"
-
-_pkg=$(shell basename -s .tar.gz ${PKG} | cut -d "-" -f 1)
-INSTALLED=$(shell find /var/lib/mk/ -name "${_pkg}-*" -type f)
 
 install:
 	@echo "Installing package archive ${PKG}"
@@ -73,8 +71,8 @@ info:
 		-exec $(MAKE) -f {} info-package -s \;
 
 remove:
-	@echo "Uninstalling package $(shell basename -s .list ${PKG})"
-	@echo "removing the $(shell basename -s .list ${PKG}) package files ..."
+	@echo "Uninstalling package $(patsubst %.list,%,$(notdir ${PKG}))"
+	@echo "removing the $(patsubst %.list,%,$(notdir ${PKG})) package files ..."
 	@echo ""
 	@xargs -P 2 rm -f < ${PKG}
 	@echo ""
