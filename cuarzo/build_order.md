@@ -1,0 +1,32 @@
+## Cuarzo build order :
+
+1. cz_skia
+1. cz_core
+1. cz_ream
+1. cz_xdgkit
+1. cz_asset_broker
+1. cz_kay
+1. clap
+1. cz_audiobox
+1. cz_taskd
+1. cz_services
+1. cz_heaven
+1. cz_marco
+1. cz_calendar
+1. cz_launchpad
+1. cz_contacs
+1. cz_desk
+1. cz_doorman
+1. cz_firmament
+1. cz_gazette
+1. cz_icon_theme
+1. SRM
+1. cz_louvre
+1. cz_mail
+1. cz_portal
+1. cz_qtcuarzo
+1. cz_reminders
+1. cz_retina
+1. cz_settings
+1. cz_shelf
+1. cz_crystals
