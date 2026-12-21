@@ -1,14 +1,14 @@
 COMMENT = type-safe Signal Framework for C++
-VERSION = 2.12.1
+VERSION = 2.12.2
 REVISION = 0
 CATEGORIES = libs
 PKGNAME = libsigc++
 HOMEPAGE = https://github.com/libsigcplusplus/libsigcplusplus
-ARCHIVE = libsigc++-2.12.1.tar.xz
-LINK = https://download.gnome.org/sources/libsigc++/2.12/libsigc++-2.12.1.tar.xz
+ARCHIVE = libsigc++-${VERSION}.tar.xz
+LINK = https://github.com/libsigcplusplus/libsigcplusplus/releases/download/${VERSION}/${ARCHIVE}
 SRCCD = archive
 BUILD = meson
-BUILDDIR = libsigc++-2.12.1
+BUILDDIR = libsigc++-${VERSION}
 BUILD_OPTION = -Dbuild-documentation=false
 
 prepare:
