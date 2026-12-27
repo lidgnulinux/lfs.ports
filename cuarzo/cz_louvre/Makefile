@@ -1,5 +1,5 @@
 COMMENT = C++ library for building Wayland compositors
-VERSION = 0.1.0.c0bfdcf20
+VERSION = 0.1.0.c28aa2aa3
 REVISION = 1
 CATEGORIES = libs
 PKGNAME = cz_louvre
@@ -8,7 +8,7 @@ ARCHIVE =
 LINK =
 SRCCD = git
 BUILD = meson
-BUILDDIR = $(CURDIR)
+BUILDDIR = Louvre
 BUILD_OPTION =
 
 prepare:

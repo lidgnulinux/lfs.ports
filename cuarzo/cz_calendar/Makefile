@@ -8,7 +8,7 @@ ARCHIVE =
 LINK =
 SRCCD = git
 BUILD = meson
-BUILDDIR = $(CURDIR)
+BUILDDIR = Calendar
 BUILD_OPTION =
 
 prepare:

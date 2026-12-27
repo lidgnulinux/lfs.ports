@@ -8,7 +8,7 @@ ARCHIVE =
 LINK =
 SRCCD = git
 BUILD = meson
-BUILDDIR = $(CURDIR)
+BUILDDIR = QtCuarzo
 BUILD_OPTION =
 
 prepare:

@@ -8,7 +8,7 @@ ARCHIVE =
 LINK =
 SRCCD = git
 BUILD = meson
-BUILDDIR = $(CURDIR)
+BUILDDIR = Skia 
 BUILD_OPTION =
 
 prepare:

@@ -1,5 +1,5 @@
 COMMENT = Dock for Cuarzo OS
-VERSION = 0.1.0.c898be4d2
+VERSION = 0.1.0.c065f7824
 REVISION = 0
 CATEGORIES = desktop
 PKGNAME = cz_shelf
@@ -8,7 +8,7 @@ ARCHIVE =
 LINK =
 SRCCD = git
 BUILD = meson
-BUILDDIR = $(CURDIR)
+BUILDDIR = Shelf
 BUILD_OPTION =
 
 prepare:

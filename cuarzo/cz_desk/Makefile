@@ -1,5 +1,5 @@
 COMMENT = Desktop for Cuarzo OS, built on Marco
-VERSION = 0.1.0.cf94d7ca5
+VERSION = 0.1.0.c9966d106
 REVISION = 0
 CATEGORIES = desktop
 PKGNAME = cz_desk
@@ -8,7 +8,7 @@ ARCHIVE =
 LINK =
 SRCCD = git
 BUILD = meson
-BUILDDIR = $(CURDIR)
+BUILDDIR = Desk
 BUILD_OPTION =
 
 prepare:

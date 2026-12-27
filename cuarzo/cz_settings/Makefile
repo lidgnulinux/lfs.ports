@@ -1,14 +1,14 @@
 COMMENT = System Settings for Cuarzo OS
-VERSION = 0.1.0.c39eb7a94
+VERSION = 0.1.0.cbdf8a669
 REVISION = 0
 CATEGORIES = tool
 PKGNAME = cz_settings
-HOMEPAGE = https://cuarzosoftware.github.io/Cuarzo
+HOMEPAGE = https://github.com/CuarzoSoftware/Settings
 ARCHIVE =
 LINK =
 SRCCD = git
 BUILD = meson
-BUILDDIR = $(CURDIR)
+BUILDDIR = Settings
 BUILD_OPTION =
 
 prepare:

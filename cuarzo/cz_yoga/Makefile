@@ -3,12 +3,12 @@ VERSION = 0.1.0.c6bbfd07e
 REVISION = 0
 CATEGORIES = libs
 PKGNAME = cz_yoga
-HOMEPAGE = https://cuarzosoftware.github.io/Cuarzo
+HOMEPAGE = https://github.com/CuarzoSoftware/Yoga
 ARCHIVE =
 LINK =
 SRCCD = git
 BUILD = meson
-BUILDDIR = $(CURDIR)
+BUILDDIR = Yoga
 BUILD_OPTION =
 
 prepare:

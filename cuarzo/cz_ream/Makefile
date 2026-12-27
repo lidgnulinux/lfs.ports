@@ -1,5 +1,5 @@
 COMMENT = C++ graphics library for Linux
-VERSION = 0.1.0.caf24403f
+VERSION = 0.1.0.c74a37191
 REVISION = 0
 CATEGORIES = libs
 PKGNAME = cz_ream
@@ -8,7 +8,7 @@ ARCHIVE =
 LINK =
 SRCCD = git
 BUILD = meson
-BUILDDIR = $(CURDIR)
+BUILDDIR = Ream
 BUILD_OPTION =
 
 prepare:

@@ -1,5 +1,5 @@
 COMMENT = C++ global-menu library for Wayland sessions
-VERSION = 0.1.0.c393192d5
+VERSION = 0.1.0.cb07f0e94
 REVISION = 0
 CATEGORIES = libs
 PKGNAME = cz_heaven
@@ -8,7 +8,7 @@ ARCHIVE =
 LINK =
 SRCCD = git
 BUILD = meson
-BUILDDIR = $(CURDIR)
+BUILDDIR = Heaven
 BUILD_OPTION =
 
 prepare:

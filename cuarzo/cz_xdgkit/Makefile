@@ -1,5 +1,5 @@
 COMMENT = XDGKit is a C++ library providing utilities for working with XDG standards
-VERSION = 0.1.0.c67b258a3
+VERSION = 2.0.0.c0c25266a
 REVISION = 0
 CATEGORIES = libs
 PKGNAME = cz_xdgkit
@@ -8,7 +8,7 @@ ARCHIVE =
 LINK =
 SRCCD = git
 BUILD = meson
-BUILDDIR = $(CURDIR)
+BUILDDIR = XDGKit
 BUILD_OPTION =
 
 prepare:

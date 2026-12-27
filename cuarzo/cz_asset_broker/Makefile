@@ -1,5 +1,5 @@
 COMMENT = Icon and image loading for Cuarzo apps
-VERSION = 0.1.0.c04327af9
+VERSION = 0.1.0.c62bd46cc
 REVISION = 1
 CATEGORIES = libs
 PKGNAME = cz_asset_broker
@@ -8,7 +8,7 @@ ARCHIVE =
 LINK =
 SRCCD = git
 BUILD = meson
-BUILDDIR = $(CURDIR)
+BUILDDIR = AssetBroker
 BUILD_OPTION =
 
 prepare:

@@ -1,5 +1,5 @@
 COMMENT = A macOS-like desktop for Linux
-VERSION = 0.1.0.c78f121e5
+VERSION = 0.1.0.cd9dd9b44
 REVISION = 0
 CATEGORIES = wayland
 PKGNAME = cz_crystals
@@ -8,7 +8,7 @@ ARCHIVE =
 LINK =
 SRCCD = git
 BUILD = meson
-BUILDDIR = $(CURDIR)
+BUILDDIR = Crystals
 BUILD_OPTION =
 
 prepare:

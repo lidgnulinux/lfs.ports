@@ -1,5 +1,5 @@
 COMMENT = The xdg-desktop-portal backend of the Cuarzo desktop
-VERSION = 0.1.0.c1b67a877
+VERSION = 0.1.0.c0990a541
 REVISION = 0
 CATEGORIES = libs
 PKGNAME = cz_portal
@@ -8,7 +8,7 @@ ARCHIVE =
 LINK =
 SRCCD = git
 BUILD = meson
-BUILDDIR = $(CURDIR)
+BUILDDIR = xdg-desktop-portal-cz
 BUILD_OPTION =
 
 prepare:
