@@ -31,20 +31,20 @@ After you have those requirements, let's build our package !
 1. Run these commands :
 
 	```
-	$ make download
+	$ make fetch
 	$ make extract
 	$ make prepare
-	$ make build		# you may need to pass -j <number of jobs> to speed up the build. For bmake build type, you need to use -j as MAKEFLAGS.
-	$ make package	# you may need to use "unshare -r make package" if you get error in stripping.
+	$ make build
+	$ make package
 	```
 
 	Explanation :
 
-	- **make download**, download source code.
+	- **make fetch**, formerly make download, fetch / download source code. We can specify which command for downloading with "FETCH_CMD" variable.
 	- **make extract**, extract source code.
 	- **make prepare**, prepare build, like patching (if needed), edit the source code, etc.
-	- **make build**, build package.
-	- **make package**, create tar.gz package.
+	- **make build**, build package, you may need to pass -j <number of jobs> to speed up the build. For bmake build type, you need to use -j as MAKEFLAGS.
+	- **make package**, create tar.gz package. You may need to use "unshare -r make package" if you get error in stripping.
 
 1. Once the package's created, we can install it using [mk](https://github.com/lidgnulinux/lfs.ports/blob/main/mk) package manager.
 

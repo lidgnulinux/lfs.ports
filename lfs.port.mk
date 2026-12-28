@@ -6,13 +6,14 @@ BINDIR=/usr/bin
 PACKAGE = ${PKGNAME}-${VERSION}-${REVISION}@${CATEGORIES}
 DESTDIR = $(CURDIR)/package
 GRAFT = no
+FETCH_CMD = fetch -Fr
 
-download:
+fetch:
 ifeq ($(SRCCD),archive)
 	@echo "Mode: Archive"
 	@if [ ! -f ${ARCHIVE} ]; then \
-		echo "File not found. Downloading ${ARCHIVE}..."; \
-		wget -c ${LINK}; \
+		echo "File not found. Downloading ${ARCHIVE} using $(word 1, ${FETCH_CMD}) ..."; \
+		${FETCH_CMD} ${LINK}; \
 	else \
 		echo "Archive ${ARCHIVE} already exists. Skipping."; \
 	fi
